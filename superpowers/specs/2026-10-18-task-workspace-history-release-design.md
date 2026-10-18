@@ -1,6 +1,6 @@
 # Task UI, workspace limit and history — release design
 
-Date: 2026-10-18. Status: proposed for review. Visual source: `allown_web` branch `prototype/task-create-history-ui`, variant A (`/app/prototype-task-ui.html?variant=A`). The prototype is not production code.
+Date: 2026-10-18. Status: approved by the user for implementation. Visual source: `allown_web` branch `prototype/task-create-history-ui`, variant A (`/app/prototype-task-ui.html?variant=A`). The prototype is not production code.
 
 ## Outcome
 
