@@ -5,13 +5,14 @@
 | Локальный каталог | Планируемый репозиторий | Ответственность |
 | --- | --- | --- |
 | `backend/` | `allown_backend` | API, worker, миграции, API-контракты, инфраструктура сервера |
+| `admin/` | Отдельный локальный репозиторий; remote не назначен | Read-only React-админка для доверенной локальной сети |
 | `web/` | `allown_web` | React-приложение, прикладная компоновка и клиентская логика |
 | `landing/` | `allown_landing` | Публичный сайт, статические страницы, ресурсы и отдельная nginx/Docker-сборка |
 | `ui-kit/` | `allown_ui` | `@task-tracker/ui`, общие компоненты, состояния, токены, Storybook |
 | `docs/` | `allown_docs` | Требования, планы, рабочие соглашения и решения между репозиториями |
 | `mobile/` | Позже | Нативное приложение; отдельная история Git уже существует |
 
-Удалённые репозитории подтверждены: `https://github.com/serk87/allown_backend`, `https://github.com/serk87/allown_web`, `https://github.com/serk87/allown_ui`, `https://github.com/serk87/allown_docs`. Репозиторий лендинга `https://github.com/serk87/allown_landing` создан пользователем; сетевой доступ проверяется при push. Фактические URL устанавливай только по ссылкам пользователя или проверенному списку его репозиториев. При отдельном клонировании сохраняй соседние каталоги `backend`, `web`, `ui-kit`, `landing`, `docs`: web использует `file:../ui-kit`, а Docker-сборка приложения ожидает общий родительский каталог.
+Удалённые репозитории подтверждены: `https://github.com/serk87/allown_backend`, `https://github.com/serk87/allown_web`, `https://github.com/serk87/allown_ui`, `https://github.com/serk87/allown_docs`. Репозиторий лендинга `https://github.com/serk87/allown_landing` создан пользователем; сетевой доступ проверяется при push. Для `admin/` remote пока не подтверждён. Фактические URL устанавливай только по ссылкам пользователя или проверенному списку его репозиториев. При отдельном клонировании сохраняй соседние каталоги `backend`, `admin`, `web`, `ui-kit`, `landing`, `docs`: web и admin используют `file:../ui-kit`, а Docker-сборка приложения ожидает общий родительский каталог. Production release assembly обязан включать checkout `admin/` рядом с backend и ui-kit.
 
 ## Начало задачи
 
