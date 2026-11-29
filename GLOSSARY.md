@@ -19,3 +19,12 @@ _Avoid_: Workspace dashboard, analytics dashboard
 **Internal admin console**:
 A read-only operator interface for service-wide information that is not part of the end-user application.
 _Avoid_: Admin panel, public dashboard
+
+
+**Cycle**:
+A project-bound delivery period with a goal and a planned set of tasks, used to organize sprint or release work and track its progress.
+_Avoid_: Workspace-wide cycle, milestone
+
+**Cycle baseline**:
+The task set recorded when a cycle starts, retained as the reference plan even when its current scope later changes.
+_Avoid_: Current task total
