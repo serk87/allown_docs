@@ -82,3 +82,7 @@ User approved publication. Web 0.5.7 (`27ea916`) and UI kit 0.1.2 (`d31d981`) we
 ## Verified r2 publication
 
 Web 0.5.8 / UI kit 0.1.3 were committed and pushed in the task feature branches. Published r2 passed 52 checks with no page errors, including visible header menu bounds, separated bulk deletion, no deletion request after cancellation and a surviving task GET. Only app-web changed; all 12 non-target containers and all 25 migration checksums remained unchanged. Synthetic data, sessions and credentials were removed. GitHub r2 releases use a unique tag, with open linked PRs and no merge. Web PR targets the actual default/base import/current-workspace because dev diverged before the published source lineage. Exact records and limitations are in the r2 report.
+
+## Merge and API documentation follow-up — 2026-12-02
+
+All three original PRs are merged into their actual primary branches with release-identical trees; 151 tests passed again. User selected OpenAPI/reference documentation only. Contract 0.9.1 documents 90 existing operations, tags and UUID/workspace links; payload schema and Go runtime remain unchanged. Documentation/landing contract commits and guide were accepted through linked PRs. Public reference passed 50 checks at 1440/390/320, with no writes/page errors. Only landing-web changed; all 12 non-target containers, 25 migration checksums, nginx and 48 non-API static files remained unchanged. Exact hashes, merges, limits and recovery are in product/2026-12-02-task-layout-sharing-merge-api.md.
