@@ -38,4 +38,3 @@
 Доказательства вне Git: `output/task-layout-sharing-20261201/api-docs-release/qa/` (preflight/postflight, состав Compose, doc-only proof, source audit и final-production-proof), `published-qa/report.json`, screenshots и `github-merge-results.json`. Credentials и разрешённые Compose-конфиги не выгружались. Живые OAuth-провайдеры, реальные токены пользователей и новые серверные записи этим статическим smoke не проверялись.
 
 Commit/push: исходники контракта, справочника и руководства сохранены и отправлены в GitHub. Merge: три исходных PR и документационные дополнения приняты в основные ветки. Deploy: статический справочник опубликован; runtime приложения и API сохранились.
-
