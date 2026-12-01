@@ -71,3 +71,10 @@ Ruling: use system Node 26 with `NODE_OPTIONS=--no-webstorage` for Vitest. Homeb
 ## Published release — supersedes the earlier unpublished stage notes
 
 User approved publication. Web 0.5.7 (`27ea916`) and UI kit 0.1.2 (`d31d981`) were committed locally, assembled from clean archives and published as `task-layout-sharing-20261201-r1` on allown.ru/app/. Only app-web changed; API and all 25 migration checksums remained unchanged, as did all 12 non-target containers. Published verification passed 43 checks with no page errors, including two-account access control, workspace selection, sharing, tags and mobile layout. Both smoke fixtures were removed, sessions revoked and server-side credentials deleted. Real OAuth providers and WebSocket were not exercised in the published smoke. No push or merge was performed. Exact versions, artifacts, scope, limitations and recovery are recorded in [the release report](../../product/task-layout-sharing-release-2026-12-01.md).
+
+## Final adjustments requested before GitHub publication
+
+- Keep the header menu within its native Dialog; reproduce the clipping before fixing the shared Popover, add a separate DropdownMenu header story and verify Docs/Overview.
+- Move bulk deletion to the far right after routine actions, retaining confirmation and matching keyboard order.
+- Local verification passed 126 web and 25 UI kit tests, types/builds/Storybook, five app widths and six story cases. Preserve the existing 320 px shell limitation.
+- Publish the exact checked feature commits and a unique r2 tag through GitHub, then verify only the required web runtime and temporary QA cleanup. Current release status is maintained in [the r2 report](../../product/task-layout-sharing-github-release-2026-12-01.md).
