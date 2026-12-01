@@ -78,3 +78,7 @@ User approved publication. Web 0.5.7 (`27ea916`) and UI kit 0.1.2 (`d31d981`) we
 - Move bulk deletion to the far right after routine actions, retaining confirmation and matching keyboard order.
 - Local verification passed 126 web and 25 UI kit tests, types/builds/Storybook, five app widths and six story cases. Preserve the existing 320 px shell limitation.
 - Publish the exact checked feature commits and a unique r2 tag through GitHub, then verify only the required web runtime and temporary QA cleanup. Current release status is maintained in [the r2 report](../../product/task-layout-sharing-github-release-2026-12-01.md).
+
+## Verified r2 publication
+
+Web 0.5.8 / UI kit 0.1.3 were committed and pushed in the task feature branches. Published r2 passed 52 checks with no page errors, including visible header menu bounds, separated bulk deletion, no deletion request after cancellation and a surviving task GET. Only app-web changed; all 12 non-target containers and all 25 migration checksums remained unchanged. Synthetic data, sessions and credentials were removed. GitHub r2 releases use a unique tag, with open linked PRs and no merge. Web PR targets the actual default/base import/current-workspace because dev diverged before the published source lineage. Exact records and limitations are in the r2 report.
