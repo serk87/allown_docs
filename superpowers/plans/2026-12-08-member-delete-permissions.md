@@ -27,3 +27,7 @@ Single versus bulk requests; bearer write scope does not override member role; m
 - Final review P2 fixed: project deletion confirmation is gated by active role and its target is reset when deletion permission is lost. Regression observed RED then GREEN.
 - Temporary PostgreSQL used its own container, no network or published ports, and in-memory data. Production services and data were not changed.
 - Commit, push and deployment were subsequently authorized; their actual results are recorded in the release report.
+
+## Published release
+
+User-authorized commit/push/deploy completed on 2026-12-08. API commit `93336cba98019f19f6d3a43017f28c1654d6e1ee`, web commit `082162378476d9669ef937aa146fb232096faa75`, policy snapshot `5ad243e108b51f0f2b4c8feeb321b33cb22ed8ff`. Remote branch SHA checks matched. The release report records 20 successful real HTTPS API checks and 5 real-browser/live-API scenarios, healthy targets, unchanged schema and non-target services, exact published hashes, removal of synthetic records/sessions, and rollback instructions.
